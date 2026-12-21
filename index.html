@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17191d">
+  <meta name="description" content="A place to talk with your communities.">
+  <title>Chat Thingy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="spaces" aria-label="Communities">
+      <a class="brand-mark" href="#" aria-label="Chat Thingy home">ct</a>
+      <div class="space-divider"></div>
+      <button class="space active" aria-label="The Commons">C</button>
+      <button class="space" aria-label="Study Room">S</button>
+      <button class="space" aria-label="Late Night">L</button>
+      <button class="add-space" aria-label="Add a community">+</button>
+      <div class="space-bottom"><span class="online-dot"></span></div>
+    </aside>
+
+    <aside class="rooms" aria-label="Community channels">
+      <header class="community-heading">
+        <div>
+          <p class="eyebrow">YOUR COMMUNITY</p>
+          <h1>The Commons</h1>
+        </div>
+        <button class="icon-button" aria-label="Community options">···</button>
+      </header>
+      <div class="room-search"><span>⌕</span><input type="search" placeholder="Find a conversation" aria-label="Find a conversation"></div>
+      <div class="section-label">TEXT CHANNELS <button aria-label="Add channel">+</button></div>
+      <nav class="channel-list">
+        <button class="channel selected" data-channel="general"><span class="hash">#</span> general</button>
+        <button class="channel" data-channel="introductions"><span class="hash">#</span> introductions</button>
+        <button class="channel" data-channel="projects"><span class="hash">#</span> projects</button>
+        <button class="channel" data-channel="off-topic"><span class="hash">#</span> off-topic</button>
+      </nav>
+      <div class="section-label direct-label">DIRECT MESSAGES <button aria-label="New message">+</button></div>
+      <div class="dm-list">
+        <button class="dm"><span class="avatar avatar-blue">M</span><span>Mika</span><i></i></button>
+        <button class="dm"><span class="avatar avatar-orange">J</span><span>Jules</span></button>
+        <button class="dm"><span class="avatar avatar-green">R</span><span>Rin</span></button>
+      </div>
+      <div class="profile">
+        <div class="avatar avatar-you">A</div>
+        <div class="profile-copy"><strong>You</strong><span>Available</span></div>
+        <button class="icon-button" aria-label="User settings">···</button>
+      </div>
+    </aside>
+
+    <main class="conversation">
+      <header class="chat-header">
+        <div class="channel-title"><span class="hash">#</span><h2 id="channel-name">general</h2></div>
+        <div class="header-actions"><span class="member-count"><i></i> 8 online</span><button class="icon-button" aria-label="Search messages">⌕</button><button class="icon-button" aria-label="More options">···</button></div>
+      </header>
+      <section class="messages" id="messages" aria-live="polite">
+        <div class="welcome">
+          <div class="welcome-icon">#</div>
+          <h2>Welcome to the conversation.</h2>
+          <p>This is the beginning of <strong>#general</strong>. Say hello.</p>
+        </div>
+        <article class="message">
+          <div class="avatar avatar-blue">M</div>
+          <div class="message-body"><div class="message-meta"><strong>Mika</strong><time>10:14 AM</time></div><p>Hey everyone! Glad this place is finally taking shape.</p></div>
+        </article>
+        <article class="message">
+          <div class="avatar avatar-orange">J</div>
+          <div class="message-body"><div class="message-meta"><strong>Jules</strong><time>10:16 AM</time></div><p>The layout feels clean. Looking forward to seeing what we build here.</p></div>
+        </article>
+        <article class="message">
+          <div class="avatar avatar-green">R</div>
+          <div class="message-body"><div class="message-meta"><strong>Rin</strong><time>10:18 AM</time></div><p>First message in the new general chat. Nice.</p></div>
+        </article>
+      </section>
+      <form class="composer" id="composer">
+        <button type="button" class="attach-button" aria-label="Add attachment">+</button>
+        <input id="message-input" type="text" placeholder="Message #general" autocomplete="off" aria-label="Write a message">
+        <button class="send-button" type="submit" aria-label="Send message">↑</button>
+      </form>
+      <p class="prototype-note">A small first build. Messages are only stored in this page for now.</p>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
