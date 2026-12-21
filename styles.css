@@ -24,7 +24,7 @@ button { color: inherit; }
 .space:hover, .space.active { border-radius: 7px; background: #d2e0d2; color: #222e25; }
 .add-space { border-radius: 7px; background: #273329; color: #a7c5b2; font-size: 24px; cursor: pointer; }
 .space-bottom { margin-top: auto; width: 9px; height: 9px; border-radius: 50%; background: #8fb99b; }
-.rooms { width: clamp(190px, 23vw, 280px); flex: 0 1 clamp(190px, 23vw, 280px); background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
+.rooms { width: clamp(170px, 23vw, 280px); flex: 0 1 clamp(170px, 23vw, 280px); background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; }
 .community-heading { padding: 25px 18px 19px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
 .section-label { color: var(--muted); font-size: 13px; font-weight: 500; letter-spacing: 0; text-transform: none; }
 .community-heading h1 { font: 600 20px 'TikTok Sans', sans-serif; margin: 0; letter-spacing: -.4px; }
@@ -42,7 +42,7 @@ button { color: inherit; }
 .channel.selected { background: #303d33; color: #edf1eb; }
 .hash { color: #858d99; font-size: 17px; font-weight: 400; }
 .direct-label { margin-top: 30px; }
-.dm-list { display: grid; gap: 4px; padding: 0 12px; }
+.dm-list { display: grid; gap: 4px; padding: 0 12px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .dm { display: flex; align-items: center; gap: 10px; padding: 6px; border: 0; background: transparent; color: #c0c9c0; border-radius: 6px; text-align: left; font-size: 14px; cursor: pointer; }
 .dm:hover { background: #292c32; }
 .avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 4px; display: grid; place-items: center; color: #20242a; font: 500 13px 'TikTok Sans', sans-serif; }
@@ -51,7 +51,7 @@ button { color: inherit; }
 .avatar-orange { background: #d7b49b; }
 .avatar-green { background: #a8c6b1; }
 .avatar-you { background: #c1b5d4; }
-.profile { margin-top: auto; padding: 13px 12px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 9px; }
+.profile { margin-top: auto; padding: 13px 12px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 9px; flex: 0 0 auto; min-height: 60px; background: var(--panel); }
 .profile-copy { display: grid; gap: 3px; min-width: 0; overflow: hidden; }
 .profile-copy strong, .profile-copy span, .dm > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dm { min-width: 0; }
@@ -117,4 +117,25 @@ button { color: inherit; }
 @media (max-width: 370px) {
   .rooms { width: clamp(118px, 40vw, 150px); flex-basis: clamp(118px, 40vw, 150px); }
   .direct-label { margin-top: 20px; }
+}
+
+
+/* Keep the account row visible when the window is short. */
+@media (max-height: 620px) {
+  .community-heading { padding-top: 12px; padding-bottom: 12px; }
+  .room-search { margin-top: 9px; margin-bottom: 12px; padding-top: 7px; padding-bottom: 7px; }
+  .direct-label { margin-top: 14px; }
+  .channel { padding-top: 6px; padding-bottom: 6px; }
+  .dm-list { flex: 1 1 auto; }
+  .profile { padding-top: 8px; padding-bottom: 8px; min-height: 52px; }
+}
+
+@media (max-height: 460px) {
+  .community-heading { padding-top: 8px; padding-bottom: 8px; }
+  .room-search { margin-top: 6px; margin-bottom: 8px; }
+  .direct-label { margin-top: 8px; }
+  .channel-list { gap: 0; }
+  .channel { padding-top: 4px; padding-bottom: 4px; }
+  .dm-list { overflow-y: auto; }
+  .profile { min-height: 46px; padding: 6px 8px; }
 }
