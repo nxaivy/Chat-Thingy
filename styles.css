@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:wght@400;500;600;700&display=swap');
 
 :root {
   color-scheme: dark;
@@ -12,22 +12,21 @@
   --accent-soft: #303b4b;
 }
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; height: 100vh; overflow: hidden; background: var(--bg); color: var(--text); font-family: Inter, sans-serif; }
+body { margin: 0; min-width: 320px; height: 100vh; overflow: hidden; background: var(--bg); color: var(--text); font-family: 'TikTok Sans', sans-serif; }
 button, input { font: inherit; }
 button { color: inherit; }
 .app-shell { display: flex; height: 100vh; }
 .spaces { width: 76px; flex: 0 0 76px; background: #141619; display: flex; align-items: center; flex-direction: column; gap: 12px; padding: 18px 0; }
-.brand-mark, .space, .add-space { width: 46px; height: 46px; display: grid; place-items: center; border: 0; text-decoration: none; font-weight: 800; font-family: 'Red Hat Display', sans-serif; }
-.brand-mark { border-radius: 15px; background: #e6e9ed; color: #20242a; font-size: 17px; letter-spacing: -1px; }
+.brand-mark, .space, .add-space { width: 46px; height: 46px; display: grid; place-items: center; border: 0; text-decoration: none; font-weight: 800; font-family: 'TikTok Sans', sans-serif; }
+.brand-mark { border-radius: 11px; background: #e6e9ed; color: #20242a; font-size: 17px; letter-spacing: -1px; }
 .space-divider { width: 28px; height: 1px; background: #34373d; margin: 1px 0 3px; }
-.space { border-radius: 16px; background: #292c32; color: #c5c9d0; font-size: 15px; cursor: pointer; transition: .16s ease; }
-.space:hover, .space.active { border-radius: 13px; background: #dce2eb; color: #222831; }
-.add-space { border-radius: 15px; background: #252a29; color: #a7c5b2; font-size: 24px; cursor: pointer; }
+.space { border-radius: 11px; background: #292c32; color: #c5c9d0; font-size: 15px; cursor: pointer; transition: .16s ease; }
+.space:hover, .space.active { border-radius: 11px; background: #dce2eb; color: #222831; }
+.add-space { border-radius: 11px; background: #252a29; color: #a7c5b2; font-size: 24px; cursor: pointer; }
 .space-bottom { margin-top: auto; width: 9px; height: 9px; border-radius: 50%; background: #8fb99b; }
 .rooms { width: 260px; flex: 0 0 260px; background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; }
 .community-heading { padding: 25px 18px 19px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
-.eyebrow, .section-label { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: 1.1px; }
-.eyebrow { margin: 0 0 5px; }
+.section-label { color: var(--muted); font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; }
 .community-heading h1 { font: 700 20px 'Red Hat Display', sans-serif; margin: 0; letter-spacing: -.4px; }
 .icon-button { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 21px; padding: 4px 7px; border-radius: 7px; }
 .icon-button:hover { background: var(--panel-raised); color: var(--text); }
@@ -46,16 +45,15 @@ button { color: inherit; }
 .dm-list { display: grid; gap: 4px; padding: 0 12px; }
 .dm { display: flex; align-items: center; gap: 10px; padding: 6px; border: 0; background: transparent; color: #b9bdc5; border-radius: 6px; text-align: left; font-size: 12px; cursor: pointer; }
 .dm:hover { background: #292c32; }
-.dm i, .member-count i { width: 7px; height: 7px; border-radius: 50%; background: #83b895; margin-left: auto; }
-.avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 11px; display: grid; place-items: center; color: #20242a; font: 700 13px 'Red Hat Display', sans-serif; }
-.dm .avatar { width: 27px; height: 27px; flex-basis: 27px; border-radius: 9px; font-size: 11px; }
+.avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 50%; display: grid; place-items: center; color: #20242a; font: 700 13px 'Red Hat Display', sans-serif; }
+.dm .avatar { width: 27px; height: 27px; flex-basis: 27px; border-radius: 50%; font-size: 11px; }
 .avatar-blue { background: #a9bed8; }
 .avatar-orange { background: #d7b49b; }
 .avatar-green { background: #a8c6b1; }
 .avatar-you { background: #c1b5d4; }
 .profile { margin-top: auto; padding: 13px 12px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 9px; }
 .profile-copy { display: grid; gap: 3px; min-width: 0; }
-.profile-copy strong { font-size: 11px; }
+.profile-copy strong { font-size: 12px; font-weight: 500; }
 .profile-copy span { font-size: 10px; color: var(--muted); }
 .profile .icon-button { margin-left: auto; }
 .conversation { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--bg); }
@@ -63,18 +61,16 @@ button { color: inherit; }
 .channel-title { display: flex; align-items: center; gap: 10px; }
 .channel-title h2 { margin: 0; font: 700 16px 'Red Hat Display', sans-serif; }
 .header-actions { display: flex; align-items: center; gap: 12px; }
-.member-count { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 10px; margin-right: 8px; }
-.member-count i { margin: 0; }
 .messages { flex: 1; overflow: auto; padding: 28px max(25px, calc((100% - 790px) / 2)); }
 .welcome { padding: 16px 0 22px; margin-bottom: 13px; border-bottom: 1px solid var(--line); }
 .welcome-icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; background: var(--accent-soft); color: #c4d2e5; font-size: 23px; margin-bottom: 15px; }
 .welcome h2 { font: 700 22px 'Red Hat Display', sans-serif; margin: 0 0 5px; letter-spacing: -.5px; }
 .welcome p { color: var(--muted); margin: 0; font-size: 11px; line-height: 1.6; }
-.welcome strong { color: #c9d5e4; font-weight: 600; }
+.welcome strong { color: #c9d5e4; font-weight: 500; }
 .message { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; }
 .message-body { min-width: 0; }
 .message-meta { display: flex; align-items: baseline; gap: 9px; margin: 1px 0 5px; }
-.message-meta strong { font-size: 11px; font-weight: 700; }
+.message-meta strong { font-size: 12px; font-weight: 600; }
 .message-meta time { color: #777e89; font-size: 9px; }
 .message p { margin: 0; color: #c6c9cf; font-size: 11px; line-height: 1.65; overflow-wrap: anywhere; }
 .composer { max-width: 840px; width: calc(100% - 50px); margin: 0 auto; min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 12px; border: 1px solid #373b43; border-radius: 10px; background: #202329; }
@@ -93,7 +89,6 @@ button { color: inherit; }
   .community-heading h1 { font-size: 17px; }
   .chat-header { padding: 0 14px; }
   .messages { padding: 22px 16px; }
-  .member-count { display: none; }
 }
 @media (max-width: 520px) {
   .spaces { display: none; }
@@ -101,7 +96,7 @@ button { color: inherit; }
   .community-heading { padding: 17px 10px; }
   .community-heading h1 { font-size: 15px; }
   .room-search { margin: 12px 8px 18px; }
-  .section-label { padding-left: 10px; padding-right: 10px; font-size: 9px; }
+  .section-label { padding-left: 10px; padding-right: 10px; font-size: 11px; }
   .channel-list { padding: 0 5px; }
   .channel { padding: 9px 7px; font-size: 10px; gap: 6px; }
   .dm-list { padding: 0 6px; }
