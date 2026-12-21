@@ -17,7 +17,7 @@ button, input { font: inherit; }
 button { color: inherit; }
 .app-shell { display: flex; height: 100vh; }
 .spaces { width: 76px; flex: 0 0 76px; background: #141619; display: flex; align-items: center; flex-direction: column; gap: 12px; padding: 18px 0; }
-.brand-mark, .space, .add-space { width: 46px; height: 46px; display: grid; place-items: center; border: 0; text-decoration: none; font-weight: 800; font-family: 'TikTok Sans', sans-serif; }
+.brand-mark, .space, .add-space { width: 46px; height: 46px; display: grid; place-items: center; border: 0; text-decoration: none; font-weight: 600; font-family: 'TikTok Sans', sans-serif; }
 .brand-mark { border-radius: 11px; background: #e6e9ed; color: #20242a; font-size: 17px; letter-spacing: -1px; }
 .space-divider { width: 28px; height: 1px; background: #34373d; margin: 1px 0 3px; }
 .space { border-radius: 11px; background: #292c32; color: #c5c9d0; font-size: 15px; cursor: pointer; transition: .16s ease; }
@@ -27,7 +27,7 @@ button { color: inherit; }
 .rooms { width: 260px; flex: 0 0 260px; background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; }
 .community-heading { padding: 25px 18px 19px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
 .section-label { color: var(--muted); font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; }
-.community-heading h1 { font: 700 20px 'Red Hat Display', sans-serif; margin: 0; letter-spacing: -.4px; }
+.community-heading h1 { font: 600 20px 'TikTok Sans', sans-serif; margin: 0; letter-spacing: -.4px; }
 .icon-button { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 21px; padding: 4px 7px; border-radius: 7px; }
 .icon-button:hover { background: var(--panel-raised); color: var(--text); }
 .room-search { margin: 16px 14px 22px; padding: 9px 10px; border-radius: 8px; display: flex; gap: 8px; align-items: center; background: #17191d; color: var(--muted); }
@@ -45,7 +45,7 @@ button { color: inherit; }
 .dm-list { display: grid; gap: 4px; padding: 0 12px; }
 .dm { display: flex; align-items: center; gap: 10px; padding: 6px; border: 0; background: transparent; color: #b9bdc5; border-radius: 6px; text-align: left; font-size: 12px; cursor: pointer; }
 .dm:hover { background: #292c32; }
-.avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 50%; display: grid; place-items: center; color: #20242a; font: 700 13px 'Red Hat Display', sans-serif; }
+.avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 50%; display: grid; place-items: center; color: #20242a; font: 500 13px 'TikTok Sans', sans-serif; }
 .dm .avatar { width: 27px; height: 27px; flex-basis: 27px; border-radius: 50%; font-size: 11px; }
 .avatar-blue { background: #a9bed8; }
 .avatar-orange { background: #d7b49b; }
@@ -59,12 +59,12 @@ button { color: inherit; }
 .conversation { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--bg); }
 .chat-header { height: 69px; flex: 0 0 69px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; padding: 0 25px; }
 .channel-title { display: flex; align-items: center; gap: 10px; }
-.channel-title h2 { margin: 0; font: 700 16px 'Red Hat Display', sans-serif; }
+.channel-title h2 { margin: 0; font: 600 16px 'TikTok Sans', sans-serif; }
 .header-actions { display: flex; align-items: center; gap: 12px; }
 .messages { flex: 1; overflow: auto; padding: 28px max(25px, calc((100% - 790px) / 2)); }
 .welcome { padding: 16px 0 22px; margin-bottom: 13px; border-bottom: 1px solid var(--line); }
 .welcome-icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; background: var(--accent-soft); color: #c4d2e5; font-size: 23px; margin-bottom: 15px; }
-.welcome h2 { font: 700 22px 'Red Hat Display', sans-serif; margin: 0 0 5px; letter-spacing: -.5px; }
+.welcome h2 { font: 600 22px 'TikTok Sans', sans-serif; margin: 0 0 5px; letter-spacing: -.5px; }
 .welcome p { color: var(--muted); margin: 0; font-size: 11px; line-height: 1.6; }
 .welcome strong { color: #c9d5e4; font-weight: 500; }
 .message { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; }
