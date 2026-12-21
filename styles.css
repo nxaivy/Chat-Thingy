@@ -24,7 +24,7 @@ button { color: inherit; }
 .space:hover, .space.active { border-radius: 7px; background: #d2e0d2; color: #222e25; }
 .add-space { border-radius: 7px; background: #273329; color: #a7c5b2; font-size: 24px; cursor: pointer; }
 .space-bottom { margin-top: auto; width: 9px; height: 9px; border-radius: 50%; background: #8fb99b; }
-.rooms { width: 260px; flex: 0 0 260px; background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; }
+.rooms { width: clamp(190px, 23vw, 280px); flex: 0 1 clamp(190px, 23vw, 280px); background: var(--panel); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; overflow: hidden; }
 .community-heading { padding: 25px 18px 19px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
 .section-label { color: var(--muted); font-size: 13px; font-weight: 500; letter-spacing: 0; text-transform: none; }
 .community-heading h1 { font: 600 20px 'TikTok Sans', sans-serif; margin: 0; letter-spacing: -.4px; }
@@ -45,14 +45,18 @@ button { color: inherit; }
 .dm-list { display: grid; gap: 4px; padding: 0 12px; }
 .dm { display: flex; align-items: center; gap: 10px; padding: 6px; border: 0; background: transparent; color: #c0c9c0; border-radius: 6px; text-align: left; font-size: 14px; cursor: pointer; }
 .dm:hover { background: #292c32; }
-.avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 8px; display: grid; place-items: center; color: #20242a; font: 500 13px 'TikTok Sans', sans-serif; }
-.dm .avatar { width: 27px; height: 27px; flex-basis: 27px; border-radius: 6px; font-size: 12px; }
+.avatar { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 4px; display: grid; place-items: center; color: #20242a; font: 500 13px 'TikTok Sans', sans-serif; }
+.dm .avatar { width: 27px; height: 27px; flex-basis: 27px; border-radius: 4px; font-size: 12px; }
 .avatar-blue { background: #a9bed8; }
 .avatar-orange { background: #d7b49b; }
 .avatar-green { background: #a8c6b1; }
 .avatar-you { background: #c1b5d4; }
 .profile { margin-top: auto; padding: 13px 12px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 9px; }
-.profile-copy { display: grid; gap: 3px; min-width: 0; }
+.profile-copy { display: grid; gap: 3px; min-width: 0; overflow: hidden; }
+.profile-copy strong, .profile-copy span, .dm > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dm { min-width: 0; }
+.community-heading > div { min-width: 0; overflow: hidden; }
+.community-heading h1 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .profile-copy strong { font-size: 14px; font-weight: 500; }
 .profile-copy span { font-size: 13px; color: var(--muted); }
 .profile .icon-button { margin-left: auto; }
@@ -84,14 +88,14 @@ button { color: inherit; }
 @media (max-width: 700px) {
   .spaces { width: 57px; flex-basis: 57px; }
   .brand-mark, .space, .add-space { width: 39px; height: 39px; }
-  .rooms { width: 205px; flex-basis: 205px; }
+  .rooms { width: clamp(175px, 30vw, 220px); flex-basis: clamp(175px, 30vw, 220px); }
   .community-heading { padding: 20px 13px 16px; }
   .chat-header { padding: 0 14px; }
   .messages { padding: 22px 16px; }
 }
 @media (max-width: 520px) {
   .spaces { display: none; }
-  .rooms { width: 150px; flex-basis: 150px; }
+  .rooms { width: clamp(132px, 38vw, 190px); flex: 0 1 clamp(132px, 38vw, 190px); }
   .community-heading { padding: 17px 10px; }
   .community-heading h1 { font-size: 17px; }
   .room-search { margin: 12px 8px 18px; }
@@ -111,6 +115,6 @@ button { color: inherit; }
   .composer { width: calc(100% - 24px); }
 }
 @media (max-width: 370px) {
-  .rooms { width: 122px; flex-basis: 122px; }
+  .rooms { width: clamp(118px, 40vw, 150px); flex-basis: clamp(118px, 40vw, 150px); }
   .direct-label { margin-top: 20px; }
 }
